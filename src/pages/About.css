@@ -1,0 +1,141 @@
+/* About Page Styles */
+.about {
+  padding: 3rem 2rem;
+  background: #f8f9fa;
+  min-height: 70vh;
+}
+
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  padding: 3rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about-container h1 {
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+.about-section {
+  margin-bottom: 3rem;
+}
+
+.about-section h2 {
+  color: #667eea;
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid #667eea;
+}
+
+.about-section p {
+  color: #7f8c8d;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+}
+
+.about-section ul {
+  list-style-position: inside;
+  color: #7f8c8d;
+  line-height: 1.8;
+}
+
+.about-section ul li {
+  margin-bottom: 0.8rem;
+}
+
+.about-section ol {
+  color: #7f8c8d;
+  line-height: 1.8;
+  margin-left: 2rem;
+}
+
+.about-section ol li {
+  margin-bottom: 0.8rem;
+}
+
+.disclaimer {
+  background: #fff3cd;
+  border: 2px solid #ffc107;
+  border-radius: 8px;
+  padding: 1.5rem;
+  border-left: 4px solid #ffc107;
+}
+
+.disclaimer p {
+  color: #856404;
+  margin-bottom: 1rem;
+}
+
+.disclaimer ul li {
+  color: #856404;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.feature {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  border: 2px solid #ecf0f1;
+  transition: all 0.3s ease;
+}
+
+.feature:hover {
+  border-color: #667eea;
+  background: #f0f4ff;
+}
+
+.feature h3 {
+  color: #2c3e50;
+  margin-bottom: 0.8rem;
+  font-size: 1.3rem;
+}
+
+.feature p {
+  color: #7f8c8d;
+  margin: 0;
+}
+
+.contact {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.contact h2 {
+  border-color: white;
+  color: white;
+}
+
+.contact p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    padding: 1.5rem;
+  }
+
+  .about-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .about-section h2 {
+    font-size: 1.3rem;
+  }
+}
