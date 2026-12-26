@@ -1,6 +1,7 @@
 import Navbar from './components/layout/Navbar'
 import Footer from './components/layout/Footer'
 import AppRouter from './router'
+import ChatWidget from './components/ai/ChatWidget'
 import './App.css'
 
 export default function App() {
@@ -11,6 +12,7 @@ export default function App() {
         <AppRouter />
       </div>
       <Footer />
+      <ChatWidget />
     </div>
   )
 }

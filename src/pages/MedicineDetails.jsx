@@ -11,6 +11,7 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Skeleton } from '@/components/ui/skeleton'
 import { Separator } from '@/components/ui/separator'
 import { Button } from '@/components/ui/button'
+import AiExplanation from '@/components/ai/AiExplanation'
 
 function DetailSkeleton() {
   return (
@@ -222,6 +223,8 @@ export default function MedicineDetails() {
                   )}
                 </CardContent>
               </Card>
+
+              <AiExplanation key={decodedName} name={decodedName} className="mb-6" />
 
               {/* Tabs */}
               <Tabs defaultValue="overview">

@@ -4,6 +4,7 @@ import { Search, AlertCircle, Frown, Loader2 } from 'lucide-react'
 import { searchMedicines } from '@/services/medicineApi'
 import MedicineCard from '@/components/MedicineCard'
 import SearchBar from '@/components/SearchBar'
+import AiExplanation from '@/components/ai/AiExplanation'
 import { Skeleton } from '@/components/ui/skeleton'
 import { Button } from '@/components/ui/button'
 
@@ -85,6 +86,8 @@ export default function MedicineList() {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        {query && <AiExplanation key={query} name={query} className="mb-6" />}
+
         {/* Result count */}
         {!loading && !error && query && total > 0 && (
           <p className="text-sm text-slate-500 mb-5">

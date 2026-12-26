@@ -85,3 +85,17 @@ git clone https://github.com/swatimishra27/MediGuide.git
 cd MediGuide
 npm install
 npm run dev
+```
+
+---
+
+## AI Assistant
+
+- Search and detail pages show a plain-language explanation of the medicine.
+- A chat button helps users find drugs by name or by what they treat.
+
+Powered by Google Gemini through LangChain. Search by meaning uses a vector index of common medicines (`server/vector/`); edit `drugs.js` and run `npm run index` to rebuild it. The API key stays on the server (`netlify/functions/chat.js`).
+
+- **Local:** copy `.env.example` to `.env.local`, add `GEMINI_API_KEY`, then run `npm run dev`.
+- **Netlify:** add `GEMINI_API_KEY` under Site configuration → Environment variables, then redeploy.
+
